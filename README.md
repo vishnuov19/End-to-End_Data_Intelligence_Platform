@@ -319,5 +319,3 @@ MCA Graduate | Data Engineering | Data Analytics | Python Development
 - Project Repository: [Data Intelligence Platform](https://github.com/vishnuov19/Data-intelligence-platform)
 
 ---
-
-*Built as a hands-on portfolio project to demonstrate data engineering, backend development, analytics, containerization, and CI practices.*
